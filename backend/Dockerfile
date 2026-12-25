@@ -1,4 +1,4 @@
-FROM eclipse-temurin:21-jre AS runtime
+FROM eclipse-temurin:21-jdk AS runtime
 WORKDIR /app
 COPY . /src
 RUN apt-get update && apt-get install -y maven && cd /src && mvn -B -DskipTests package
