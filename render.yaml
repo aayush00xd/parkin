@@ -23,3 +23,5 @@ services:
         sync: false
       - key: REDIS_PORT
         value: 6379
+      - key: RENDER_EXTERNAL_HOSTNAME
+        value: smart-parking-backend.<your-subdomain>.render.com
