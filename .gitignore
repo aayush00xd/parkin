@@ -1,0 +1,12 @@
+node_modules/
+dist/
+target/
+.env
+.idea/
+.vscode/
+*.log
+tools-maven/
+tools-maven.zip
+backend/target/
+frontend/dist/
+frontend/node_modules/
